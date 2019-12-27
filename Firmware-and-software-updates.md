@@ -1,4 +1,4 @@
-There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to open the device, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device, so the first update should use the flash method. 
+There are two methods for installing custom firmware, the flash method and the OPK method. The OPK method avoids having to remove the battery, but it's wise to replace the (rather cheap and unreliable) SD card that comes with the device.
 
 There is no OPK release at this time. 
 
@@ -11,7 +11,7 @@ There is no OPK release at this time.
 3. Use the "Start" button to select "Ok" as needed to proceed with the update.
 4. System will reboot. After this point the updater OPK can be deleted. 
 
-The latest flash-firmware release (installed by opening the device up) is v026.
+The latest flash-firmware release (installed by removing the SD card behind the battery) is v026.
 
 ## GKD350h v026 BASE 2019-11-25 Firmware (STABLE RELEASE)
 ### [Download Here](https://rs97.bitgala.xyz/GKD350H/Firmware/GK350H-20191125-v026-Minimal-EN.zip)
