@@ -24,22 +24,22 @@ The latest flash-firmware release (installed by opening the device up) is v026.
 3. Then finally extend the ext4 partition with diskgenius or any other partition tool and you'll be good to go.
 
 ### See Changelogs below:
-GK350H-20191031-v025<br>
-1.Translated all to English
-2.Added My new DekUI theme as default
-3.Organised working only releases into English
-4.Updated pcsx4all emulator was not in previous release.
+### GK350H-20191031-v025<br>
+1. Translated all to English
+2. Added My new DekUI theme as default
+3. Organised working only releases into English
+4. Updated pcsx4all emulator was not in previous release.
 
-GK350H-20191018-v024<br>
-1.improved the stability.
-2.auto resize the data partition on first boot
-3.added a performance mode, has 7 level, each level provide 2-3% performance boost
+### GK350H-20191018-v024<br>
+1. improved the stability.
+2. auto resize the data partition on first boot
+3. added a performance mode, has 7 level, each level provide 2-3% performance boost
 4.  easyrpg emulator
 5. snesemu fixed the button remap
 6. optimized the psx emulator
 
-GK350H-20191007-v022<br>
-1.  fix analog drift.
+### GK350H-20191007-v022<br>
+1. fix analog drift.
 2. fix no sound when boot with headphone plugged
 3. fix speaker not mute when plug the headphone in
 4. a new snes emulator.
