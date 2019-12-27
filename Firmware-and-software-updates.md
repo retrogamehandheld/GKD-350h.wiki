@@ -21,7 +21,7 @@ The latest flash-firmware release (installed by removing the SD card behind the 
 
 1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
 2. Flash using Balena Etcher
-3. Then finally extend the ext4 partition with diskgenius or any other partition tool and you'll be good to go.
+3. Then finally extend the last (fat32) partition with diskgenius or any other partition tool and you'll be good to go.
 
 ### See Changelogs below:
 ### GK350H-20191031-v025<br>
