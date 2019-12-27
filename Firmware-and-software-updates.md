@@ -15,22 +15,22 @@ The latest flash-firmware release (installed by opening the device up) is v026.
 
 ## GKD350h v026 BASE 2019-11-25 Firmware (STABLE RELEASE)
 ### [Download Here](https://rs97.bitgala.xyz/GKD350H/Firmware/GK350H-20191125-v026-Minimal-EN.zip)
-
+### [Supplemental software pack here](https://rs97.bitgala.xyz/GKD350H/localpack/gkd350h_local_pack_v3.zip)
 ## Installation 
 **PLEASE MAKE A BACKUP FIRST BEFORE YOU FLASH THIS**
 
 1. Remove the internal sd card make sure you completely wipe it inc all the partitions 
 2. Flash using Balena Etcher
-3. Then finally extend the ext4 partition with diskgenius or any other partition tool and your be good to go.
+3. Then finally extend the ext4 partition with diskgenius or any other partition tool and you'll be good to go.
 
 ### See Changelogs below:
-GK350H-20191031-v025
+GK350H-20191031-v025<br>
 1.Translated all to English
 2.Added My new DekUI theme as default
 3.Organised working only releases into English
 4.Updated pcsx4all emulator was not in previous release.
 
-GK350H-20191018-v024 
+GK350H-20191018-v024<br>
 1.improved the stability.
 2.auto resize the data partition on first boot
 3.added a performance mode, has 7 level, each level provide 2-3% performance boost
@@ -38,7 +38,7 @@ GK350H-20191018-v024
 5. snesemu fixed the button remap
 6. optimized the psx emulator
 
-GK350H-20191007-v022
+GK350H-20191007-v022<br>
 1.  fix analog drift.
 2. fix no sound when boot with headphone plugged
 3. fix speaker not mute when plug the headphone in
