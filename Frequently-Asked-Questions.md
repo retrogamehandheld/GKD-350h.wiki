@@ -14,11 +14,5 @@ Please note that while ext2 and ext3 are technically functional as SD card files
 **Can I install IPKs on my device?**<br>
 No. An IPK is a package format used by the RetroFW operating system, which is used on other devices such as the LDK and RG-300. The GKD350h's OpenDingux operating system doesn't know what to do with IPK files, and instead uses the OPK package format for software. 
 
-**I plugged my device into my PC and nothing happened?**<br>
-The GKD350h doesn't use Mass Storage mode when connected to a PC. There's a method to connect over USB but the simplest method for transferring files is to just use a MicroSD card.
-
-**I heard you can do some cool stuff connected to the PC though!**<br>
-Then head on over to [this Wiki page](https://github.com/retrogamehandheld/OpenDingux/wiki/Connecting-from-your-PC) and follow the instructions listed.
-
 **How do I install these OPK files?**<br>
 OpenDingux has a package "management" system that's both simple and complex. All "installed" OPKs are stored in /media/data/apps on the device. To install an OPK, simply move it to this folder. To uninstall, delete it or move it out of this folder (I'd suggest moving it somewhere else in case you want to reinstall it again later). Unfortunately there's no way at this time to select an OPK file and have it automatically moved to the apps folder, but it's easy enough to copy off of the SD card to /media/data/apps.
